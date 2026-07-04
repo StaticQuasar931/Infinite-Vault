@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Infinite Vault</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main id="shell">
+    <section id="topbar" aria-label="Run status">
+      <div class="brand">
+        <span class="mark">IV</span>
+        <div>
+          <h1>Infinite Vault</h1>
+          <p id="ruleLine">Rule: Standard Vault</p>
+        </div>
+      </div>
+      <div id="stats"></div>
+      <div class="actions">
+        <button id="muteBtn" type="button" title="Mute">Sound</button>
+        <button id="pauseBtn" type="button" title="Pause">Pause</button>
+      </div>
+    </section>
+
+    <section id="stageWrap">
+      <canvas id="game" width="1280" height="720" aria-label="Infinite Vault game canvas"></canvas>
+      <div id="toast"></div>
+      <div id="overlay" class="show">
+        <div class="panel">
+          <h2>Crack the vault inside the vault.</h2>
+          <p>Grab loot and keycards, dodge drones and traps, then open the inner door. Every depth changes the rules.</p>
+          <div class="choiceGrid" id="choiceGrid"></div>
+          <div class="buttonRow">
+            <button id="startBtn" type="button">Start Heist</button>
+            <button id="helpBtn" type="button">Controls</button>
+            <button id="restartBtn" type="button" class="ghost hidden">Restart</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <span>Move: WASD or arrows</span>
+      <span>Dash: Space or Shift</span>
+      <span>EMP: E at full charge</span>
+      <span>Pause: P or Esc</span>
+    </footer>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>

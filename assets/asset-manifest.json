@@ -1,0 +1,410 @@
+{
+  "thiefIdle": {
+    "src": "assets/player/thief-idle.png",
+    "category": "Player",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 17, "offsetX": 0, "offsetY": 4 },
+    "transparent": true,
+    "notes": "Main player idle frame"
+  },
+  "thiefRun": {
+    "src": "assets/player/thief-run.png",
+    "category": "Player",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 17, "offsetX": 0, "offsetY": 4 },
+    "transparent": true,
+    "notes": "Main player running frame"
+  },
+  "dashEffect": {
+    "src": "assets/player/dash-effect.png",
+    "category": "Player",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Dash smear and motion burst"
+  },
+  "damageFlash": {
+    "src": "assets/player/damage-flash.png",
+    "category": "Player",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Player damage hit effect"
+  },
+  "patrolDrone": {
+    "src": "assets/drones/patrol-drone.png",
+    "category": "Drones",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 18, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Patrol drone with route behavior"
+  },
+  "hunterDrone": {
+    "src": "assets/drones/hunter-drone.png",
+    "category": "Drones",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 19, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Hunter drone that chases on sight"
+  },
+  "heavyDrone": {
+    "src": "assets/drones/heavy-drone.png",
+    "category": "Drones",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 25, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Slow blocking heavy drone"
+  },
+  "disabledDrone": {
+    "src": "assets/drones/disabled-drone.png",
+    "category": "Drones",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 20, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "EMP disabled drone state"
+  },
+  "droneAlert": {
+    "src": "assets/drones/drone-alert.png",
+    "category": "Drones",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Drone alert icon used over enemies"
+  },
+  "droneShadow": {
+    "src": "assets/drones/drone-shadow.png",
+    "category": "Drones",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Soft drone shadow"
+  },
+  "floorTexture": {
+    "src": "assets/rooms/floor-texture.jpg",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": false,
+    "notes": "Opaque floor texture"
+  },
+  "wallTexture": {
+    "src": "assets/rooms/wall-texture.jpg",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": "room border", "height": "room border", "offsetX": 0, "offsetY": 0 },
+    "transparent": false,
+    "notes": "Opaque wall texture"
+  },
+  "vaultDoor": {
+    "src": "assets/rooms/vault-door.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 46, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Main locked vault door"
+  },
+  "innerVaultDoor": {
+    "src": "assets/rooms/inner-vault-door.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 42, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Reward door to next vault"
+  },
+  "doorOpeningEffect": {
+    "src": "assets/rooms/door-opening-effect.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Golden opening effect"
+  },
+  "crackedWall": {
+    "src": "assets/rooms/cracked-wall.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 80, "height": 42, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Damaged wall variation"
+  },
+  "securityPanel": {
+    "src": "assets/rooms/security-panel.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 34, "height": 42, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Glowing keypad and alarm panel"
+  },
+  "wires": {
+    "src": "assets/rooms/wires.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 62, "height": 26, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Decorative wall and floor wiring"
+  },
+  "vent": {
+    "src": "assets/rooms/vent.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 58, "height": 28, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Decorative vent cover"
+  },
+  "crate": {
+    "src": "assets/rooms/crate.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 50, "height": 42, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Solid obstacle crate"
+  },
+  "goldBarsProp": {
+    "src": "assets/rooms/gold-bars-prop.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 54, "height": 28, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Decorative gold bar stack"
+  },
+  "cashBagProp": {
+    "src": "assets/rooms/cash-bag-prop.png",
+    "category": "Vault rooms",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 22, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Decorative cash bag"
+  },
+  "laserBeam": {
+    "src": "assets/hazards/laser-beam.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": "variable", "height": 14, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Active laser beam"
+  },
+  "laserEmitter": {
+    "src": "assets/hazards/laser-emitter.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 18, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Laser end emitter"
+  },
+  "laserTurret": {
+    "src": "assets/hazards/laser-turret.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 23, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Rotating laser turret"
+  },
+  "spikeTrap": {
+    "src": "assets/hazards/spike-trap.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 48, "height": 48, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Floor spike trap"
+  },
+  "electricTile": {
+    "src": "assets/hazards/electric-tile.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "rect", "width": 54, "height": 54, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Electric floor hazard"
+  },
+  "floodOverlay": {
+    "src": "assets/hazards/flood-overlay.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Flood rule visual overlay"
+  },
+  "sparksEffect": {
+    "src": "assets/hazards/sparks-effect.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Fire and sparks particle sprite"
+  },
+  "fogOverlay": {
+    "src": "assets/hazards/fog-overlay.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Darkness and fog rule overlay"
+  },
+  "gravityAnomaly": {
+    "src": "assets/hazards/gravity-anomaly.png",
+    "category": "Hazards",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 42, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Gravity rule visual effect"
+  },
+  "cashStack": {
+    "src": "assets/loot/cash-stack.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 15, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Cash pickup"
+  },
+  "goldBar": {
+    "src": "assets/loot/gold-bar.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 15, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "High value gold pickup"
+  },
+  "diamond": {
+    "src": "assets/loot/diamond.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 14, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Rare diamond pickup"
+  },
+  "keycard": {
+    "src": "assets/loot/keycard.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 14, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Unlock pickup"
+  },
+  "empCharge": {
+    "src": "assets/loot/emp-charge.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 15, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "EMP charge pickup"
+  },
+  "shieldBattery": {
+    "src": "assets/loot/shield-battery.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 15, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Temporary shield pickup and upgrade icon"
+  },
+  "speedBoost": {
+    "src": "assets/loot/speed-boost.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 15, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Speed upgrade icon"
+  },
+  "mysteryRelic": {
+    "src": "assets/loot/mystery-relic.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 16, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Mystery relic pickup"
+  },
+  "vaultCore": {
+    "src": "assets/loot/vault-core.png",
+    "category": "Loot and upgrades",
+    "size": "auto",
+    "hitbox": { "type": "circle", "radius": 18, "offsetX": 0, "offsetY": 0 },
+    "transparent": true,
+    "notes": "Vault core objective pickup"
+  },
+  "uiHealth": {
+    "src": "assets/ui/health.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Health UI icon"
+  },
+  "uiShield": {
+    "src": "assets/ui/shield.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Shield UI icon"
+  },
+  "uiDepth": {
+    "src": "assets/ui/depth.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Depth UI icon"
+  },
+  "uiMoney": {
+    "src": "assets/ui/money.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Money UI icon"
+  },
+  "uiKeycard": {
+    "src": "assets/ui/keycard-icon.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Keycard UI icon"
+  },
+  "uiEmp": {
+    "src": "assets/ui/emp-icon.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "EMP UI icon"
+  },
+  "uiDash": {
+    "src": "assets/ui/dash-cooldown.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Dash cooldown UI icon"
+  },
+  "uiWarning": {
+    "src": "assets/ui/warning.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Warning UI icon"
+  },
+  "uiRule": {
+    "src": "assets/ui/rule-modifier.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Rule modifier UI icon"
+  },
+  "uiDroneAlert": {
+    "src": "assets/ui/drone-alert-icon.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Drone alert UI icon"
+  },
+  "uiExitDoor": {
+    "src": "assets/ui/exit-door.png",
+    "category": "UI icons",
+    "size": "auto",
+    "hitbox": { "type": "none" },
+    "transparent": true,
+    "notes": "Exit door UI icon"
+  }
+}
